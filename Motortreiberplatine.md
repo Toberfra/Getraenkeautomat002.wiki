@@ -15,5 +15,5 @@ Aktive Bauteile:
 1. DRV8823
 1. Adµm xxx
 
-[Schaltbild](https://github.com/Toberfra/Getraenkeautomat002/Hardware/Motortreiber001/Schaltplan.svg)
+[Schaltbild](https://github.com/Toberfra/Getraenkeautomat002/blob/master/Hardware/Motortreiber001/Schaltplan.pdf)
 
