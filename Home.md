@@ -1,0 +1,1 @@
+Bau eines privaten vollautomatischen Getränkeautomatens oder eines Cocktailmixers
